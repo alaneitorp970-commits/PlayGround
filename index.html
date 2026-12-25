@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#10130f">
+<title>HUSS HUSS HUSS: EL PUEBLO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar"><div class="brand-mark">☾</div><div class="brand"><strong>HUSS HUSS HUSS</strong><span>EL PUEBLO</span></div><div class="top-right"><span class="chapter-tag" id="chapterTag">CAPÍTULO 01</span><button class="icon-btn" id="soundBtn" aria-label="Sonido">♫</button><button class="icon-btn" id="pauseBtn" aria-label="Pausa">Ⅱ</button></div></header>
+  <section class="stage-wrap">
+    <canvas id="game" width="960" height="540" aria-label="Juego de aventura top-down"></canvas>
+    <div class="vignette"></div>
+    <div class="screen" id="menuScreen"><div class="menu-copy"><div class="eyebrow"><i></i> UNA AVENTURA DE TERROR Y AMISTAD</div><h1>HUSS HUSS<br><em>HUSS:</em> EL PUEBLO</h1><p class="intro">Las vacaciones terminaron. La noche apenas comienza.</p><div class="menu-actions"><button class="primary" id="playBtn">JUGAR <span>→</span></button><button class="secondary" id="continueBtn">CONTINUAR <small>CAPÍTULO GUARDADO</small></button></div><div class="menu-foot"><span>7 CAPÍTULOS</span><b>✦</b><span>3 FINALES</span><b>✦</b><span>NO HAGAS RUIDO</span></div></div><div class="menu-art"><div class="moon"></div><div class="distant-hill"></div><div class="silhouette house-one"></div><div class="silhouette house-two"></div><div class="creature-sil">?</div><div class="art-caption">PUEBLO DE SAN HUSSO<br><small>POBLACIÓN: 47… AYER</small></div></div><div class="menu-bottom"><span>WASD / FLECHAS PARA MOVERSE</span><span>© 2026 · HISTORIAS DEL PUEBLO</span></div></div>
+    <div class="screen hidden" id="pauseScreen"><div class="modal-card"><div class="eyebrow">TÓMATE UN RESPIRO</div><h2>PAUSA</h2><p>La noche no espera a nadie.</p><button class="primary wide" id="resumeBtn">VOLVER AL JUEGO <span>→</span></button><button class="secondary wide" id="menuBtn">VOLVER AL MENÚ</button></div></div>
+    <div class="screen hidden" id="endScreen"><div class="modal-card"><div class="eyebrow" id="endEyebrow">FIN DEL CAPÍTULO</div><h2 id="endTitle">LO LOGRASTE</h2><p id="endText"></p><button class="primary wide" id="nextBtn">CONTINUAR <span>→</span></button><button class="secondary wide" id="retryBtn">REINTENTAR</button></div></div>
+    <div class="toast hidden" id="toast"></div>
+    <div class="dialogue hidden" id="dialogue"><div class="portrait" id="portrait">?</div><div><strong id="speaker">Vecino</strong><p id="dialogueText"></p></div><button id="dialogueClose">×</button></div>
+    <div class="touch-controls" id="touchControls"><div class="joy-area" id="joy"><div class="joy-base"><div class="joy-knob" id="joyKnob"></div></div></div><div class="action-buttons"><button class="touch-btn run" data-action="run">CORRER</button><button class="touch-btn" data-action="interact">USAR</button><button class="touch-btn hide" data-action="hide">ESCONDER</button><button class="touch-btn bag" data-action="inventory">BOLSA</button></div></div>
+  </section>
+  <footer class="hud"><div class="mission"><span class="hud-label">OBJETIVO</span><strong id="objective">Habla con los vecinos</strong><span id="hint">Acércate y pulsa E para interactuar</span></div><div class="status"><div class="stat lives"><span>♥</span><div><small>VIDAS</small><strong id="lives">♥ ♥ ♥</strong></div></div><div class="stat energy"><span>⚡</span><div><small>ENERGÍA</small><div class="meter"><i id="energyBar"></i></div></div></div><div class="stat inventory"><span>▣</span><div><small>MOCHILA</small><strong id="inventoryCount">0 objetos</strong></div><button id="inventoryBtn" title="Inventario">＋</button></div></div></footer>
+  <div class="inventory-panel hidden" id="inventoryPanel"><div><strong>MOCHILA</strong><button id="inventoryClose">×</button></div><p id="inventoryList">Todavía no llevas nada.</p></div>
+  <div class="level-progress"><div id="progressFill"></div></div>
+</main>
+<script src="game.js"></script>
+</body></html>
